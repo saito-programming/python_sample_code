@@ -4,6 +4,7 @@ def generate_hash(pw):
     return hashlib.md5(pw.encode("utf-8")).hexdigest()   
 
 if __name__ == "__main__":
+    # salt.pyがあって、ファイル内にSALT変数があればソルトを利用します
     try:
       import salt
     
